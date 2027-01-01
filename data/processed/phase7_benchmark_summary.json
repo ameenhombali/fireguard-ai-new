@@ -1,0 +1,29 @@
+{
+  "total_paired_experiments": 30,
+  "total_episodes_run": 60,
+  "seeds": [
+    42,
+    7
+  ],
+  "fleet_configs": [
+    {
+      "n_agents": 2,
+      "water_capacity": 100.0
+    },
+    {
+      "n_agents": 4,
+      "water_capacity": 100.0
+    },
+    {
+      "n_agents": 6,
+      "water_capacity": 150.0
+    }
+  ],
+  "winner_counts": {
+    "optimised": 18,
+    "baseline": 9,
+    "tie": 3
+  },
+  "grid_size": 64,
+  "note": "All scenarios use synthetic configurable weather/fuel/elevation presets with identical initial conditions per paired baseline/optimised run."
+}

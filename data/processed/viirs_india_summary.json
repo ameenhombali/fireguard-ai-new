@@ -1,0 +1,193 @@
+{
+  "raw_file": "data\\raw\\fire_archive_J1V-C2_44094.csv",
+  "raw_file_size_bytes": 296226115,
+  "cleaned_parquet_file": "data\\processed\\viirs_india_2020_2025_cleaned.parquet",
+  "cleaned_parquet_size_bytes": 67135857,
+  "chunk_size": 250000,
+  "chunks_processed": 15,
+  "actual_columns": [
+    "latitude",
+    "longitude",
+    "brightness",
+    "scan",
+    "track",
+    "acq_date",
+    "acq_time",
+    "satellite",
+    "instrument",
+    "confidence",
+    "version",
+    "bright_t31",
+    "frp",
+    "daynight",
+    "type"
+  ],
+  "total_raw_rows": 3691147,
+  "invalid_rows_removed": 0,
+  "exact_duplicates_removed": 0,
+  "spatiotemporal_duplicates_flagged_not_removed": 1,
+  "cleaned_rows_saved": 3691147,
+  "missing_values_raw": {
+    "latitude": 0,
+    "longitude": 0,
+    "brightness": 0,
+    "scan": 0,
+    "track": 0,
+    "acq_date": 0,
+    "acq_time": 0,
+    "satellite": 0,
+    "instrument": 0,
+    "confidence": 0,
+    "version": 0,
+    "bright_t31": 0,
+    "frp": 0,
+    "daynight": 0,
+    "type": 0
+  },
+  "validation": {
+    "invalid_latitude_rows": 0,
+    "invalid_longitude_rows": 0,
+    "invalid_date_rows": 0,
+    "invalid_time_rows": 0,
+    "negative_frp_rows": 0,
+    "zero_frp_rows": 316,
+    "outside_india_bbox_rows": 0,
+    "india_bbox_used": [
+      6.0,
+      38.0,
+      68.0,
+      98.0
+    ]
+  },
+  "spatial_bounds": {
+    "lat_min": 8.03679,
+    "lat_max": 34.76017,
+    "lon_min": 68.50005,
+    "lon_max": 97.20707
+  },
+  "temporal_bounds": {
+    "min_date": "2020-01-01",
+    "max_date": "2025-12-31"
+  },
+  "frp_stats": {
+    "min": 0.0,
+    "max": 2160.96,
+    "mean": 6.197,
+    "approx_p50_median": 3.56,
+    "approx_p90": 11.2,
+    "approx_p95": 16.93,
+    "approx_p99": 49.673
+  },
+  "brightness_range_k": [
+    207.93,
+    367.0
+  ],
+  "bright_t31_range_k": [
+    235.11,
+    379.69
+  ],
+  "confidence_counts": {
+    "n": 2968675,
+    "l": 627229,
+    "h": 95243
+  },
+  "daynight_counts": {
+    "D": 2609220,
+    "N": 1081927
+  },
+  "type_counts": {
+    "0": 3264222,
+    "2": 419751,
+    "3": 7150,
+    "1": 24
+  },
+  "satellite_counts": {
+    "N20": 3691147
+  },
+  "instrument_counts": {
+    "VIIRS": 3691147
+  },
+  "version_counts": {
+    "2": 3691147
+  },
+  "yearly_counts": {
+    "2020": 494734,
+    "2021": 764797,
+    "2022": 606855,
+    "2023": 591145,
+    "2024": 578062,
+    "2025": 655554
+  },
+  "top_10_1deg_cells": [
+    {
+      "lat_bin": 30,
+      "lon_bin": 75,
+      "count": 111501,
+      "frp_sum": 812091.2201996595,
+      "mean_frp": 7.283
+    },
+    {
+      "lat_bin": 23,
+      "lon_bin": 86,
+      "count": 96880,
+      "frp_sum": 240165.49997908622,
+      "mean_frp": 2.479
+    },
+    {
+      "lat_bin": 30,
+      "lon_bin": 74,
+      "count": 81856,
+      "frp_sum": 653354.9002054781,
+      "mean_frp": 7.982
+    },
+    {
+      "lat_bin": 31,
+      "lon_bin": 75,
+      "count": 60111,
+      "frp_sum": 376943.24001728,
+      "mean_frp": 6.271
+    },
+    {
+      "lat_bin": 21,
+      "lon_bin": 83,
+      "count": 52148,
+      "frp_sum": 198557.17006139457,
+      "mean_frp": 3.808
+    },
+    {
+      "lat_bin": 20,
+      "lon_bin": 85,
+      "count": 50924,
+      "frp_sum": 145352.03998106718,
+      "mean_frp": 2.854
+    },
+    {
+      "lat_bin": 22,
+      "lon_bin": 77,
+      "count": 48692,
+      "frp_sum": 248186.7400260195,
+      "mean_frp": 5.097
+    },
+    {
+      "lat_bin": 19,
+      "lon_bin": 80,
+      "count": 47599,
+      "frp_sum": 226109.0600347519,
+      "mean_frp": 4.75
+    },
+    {
+      "lat_bin": 18,
+      "lon_bin": 80,
+      "count": 47455,
+      "frp_sum": 210521.63007409126,
+      "mean_frp": 4.436
+    },
+    {
+      "lat_bin": 30,
+      "lon_bin": 76,
+      "count": 47448,
+      "frp_sum": 295699.0600463748,
+      "mean_frp": 6.232
+    }
+  ]
+}

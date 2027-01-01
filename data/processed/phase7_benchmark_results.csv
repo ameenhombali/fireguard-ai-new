@@ -1,0 +1,61 @@
+scenario,strategy,seed,n_agents,water_capacity_per_agent,initial_ignitions,contained,burned_area_km2,burned_cells,remaining_active_fires,containment_time_min,water_consumed,cells_suppressed,travel_distance_cells,resource_efficiency_cells_per_water,final_step,winner
+Small Wildfire,baseline,42,2,100.0,1,True,0.01,1,0,50.0,6.0,1,47.6,0.1667,5,tie
+Small Wildfire,optimised,42,2,100.0,1,True,0.01,1,0,50.0,6.0,1,47.6,0.1667,5,tie
+Small Wildfire,baseline,7,2,100.0,1,True,0.04,4,0,90.0,42.0,7,64.6,0.1667,9,optimised
+Small Wildfire,optimised,7,2,100.0,1,True,0.04,4,0,80.0,36.0,6,61.08,0.1667,8,optimised
+Small Wildfire,baseline,42,4,100.0,1,True,0.01,1,0,40.0,6.0,1,80.71,0.1667,4,tie
+Small Wildfire,optimised,42,4,100.0,1,True,0.01,1,0,40.0,6.0,1,80.71,0.1667,4,tie
+Small Wildfire,baseline,7,4,100.0,1,True,0.01,1,0,60.0,30.0,5,100.37,0.1667,6,baseline
+Small Wildfire,optimised,7,4,100.0,1,True,0.02,2,0,60.0,24.0,4,103.44,0.1667,6,baseline
+Small Wildfire,baseline,42,6,150.0,1,True,0.01,1,0,40.0,6.0,1,117.34,0.1667,4,tie
+Small Wildfire,optimised,42,6,150.0,1,True,0.01,1,0,40.0,6.0,1,117.34,0.1667,4,tie
+Small Wildfire,baseline,7,6,150.0,1,True,0.01,1,0,60.0,36.0,6,151.07,0.1667,6,baseline
+Small Wildfire,optimised,7,6,150.0,1,True,0.02,2,0,50.0,24.0,4,140.14,0.1667,5,baseline
+Medium Wildfire,baseline,42,2,100.0,2,False,1.75,175,68,,200.0,34,105.05,0.17,30,optimised
+Medium Wildfire,optimised,42,2,100.0,2,True,0.87,87,0,230.0,180.0,30,132.02,0.1667,23,optimised
+Medium Wildfire,baseline,7,2,100.0,2,False,3.13,313,79,,200.0,34,83.6,0.17,30,optimised
+Medium Wildfire,optimised,7,2,100.0,2,True,0.29,29,0,140.0,102.0,17,88.64,0.1667,14,optimised
+Medium Wildfire,baseline,42,4,100.0,2,True,0.04,4,0,80.0,90.0,15,114.61,0.1667,8,baseline
+Medium Wildfire,optimised,42,4,100.0,2,True,0.06,6,0,80.0,78.0,13,109.2,0.1667,8,baseline
+Medium Wildfire,baseline,7,4,100.0,2,True,0.21,21,0,190.0,312.0,52,191.14,0.1667,19,optimised
+Medium Wildfire,optimised,7,4,100.0,2,True,0.14,14,0,150.0,168.0,28,203.35,0.1667,15,optimised
+Medium Wildfire,baseline,42,6,150.0,2,True,0.01,1,0,70.0,78.0,13,159.45,0.1667,7,optimised
+Medium Wildfire,optimised,42,6,150.0,2,True,0.01,1,0,60.0,72.0,12,144.31,0.1667,6,optimised
+Medium Wildfire,baseline,7,6,150.0,2,True,0.02,2,0,80.0,84.0,14,183.18,0.1667,8,baseline
+Medium Wildfire,optimised,7,6,150.0,2,True,0.05,5,0,60.0,78.0,13,143.07,0.1667,6,baseline
+Large Wildfire,baseline,42,2,100.0,3,False,1.95,195,76,,200.0,34,117.51,0.17,30,baseline
+Large Wildfire,optimised,42,2,100.0,3,False,1.98,198,39,,200.0,34,130.44,0.17,30,baseline
+Large Wildfire,baseline,7,2,100.0,3,False,7.65,765,190,,200.0,34,78.67,0.17,30,optimised
+Large Wildfire,optimised,7,2,100.0,3,False,6.29,629,142,,200.0,34,130.95,0.17,30,optimised
+Large Wildfire,baseline,42,4,100.0,3,True,0.29,29,0,170.0,264.0,44,180.41,0.1667,17,optimised
+Large Wildfire,optimised,42,4,100.0,3,True,0.09,9,0,90.0,126.0,21,124.75,0.1667,9,optimised
+Large Wildfire,baseline,7,4,100.0,3,False,4.8,480,157,,400.0,68,141.47,0.17,30,optimised
+Large Wildfire,optimised,7,4,100.0,3,False,1.93,193,18,,400.0,68,264.71,0.17,30,optimised
+Large Wildfire,baseline,42,6,150.0,3,True,0.03,3,0,90.0,138.0,23,194.42,0.1667,9,baseline
+Large Wildfire,optimised,42,6,150.0,3,True,0.04,4,0,80.0,114.0,19,185.59,0.1667,8,baseline
+Large Wildfire,baseline,7,6,150.0,3,False,1.4,140,54,,798.0,133,377.92,0.1667,30,optimised
+Large Wildfire,optimised,7,6,150.0,3,True,0.12,12,0,70.0,144.0,24,155.21,0.1667,7,optimised
+Multiple Simultaneous Wildfires,baseline,42,2,100.0,5,False,7.65,765,211,,200.0,34,84.43,0.17,30,optimised
+Multiple Simultaneous Wildfires,optimised,42,2,100.0,5,False,4.63,463,148,,200.0,34,145.75,0.17,30,optimised
+Multiple Simultaneous Wildfires,baseline,7,2,100.0,5,False,9.92,992,306,,200.0,34,63.28,0.17,30,optimised
+Multiple Simultaneous Wildfires,optimised,7,2,100.0,5,False,5.63,563,197,,200.0,34,127.12,0.17,30,optimised
+Multiple Simultaneous Wildfires,baseline,42,4,100.0,5,True,0.14,14,0,210.0,324.0,54,207.52,0.1667,21,baseline
+Multiple Simultaneous Wildfires,optimised,42,4,100.0,5,True,0.16,16,0,110.0,144.0,24,146.82,0.1667,11,baseline
+Multiple Simultaneous Wildfires,baseline,7,4,100.0,5,False,4.0,400,169,,400.0,68,129.33,0.17,30,optimised
+Multiple Simultaneous Wildfires,optimised,7,4,100.0,5,True,0.44,44,0,140.0,222.0,37,164.75,0.1667,14,optimised
+Multiple Simultaneous Wildfires,baseline,42,6,150.0,5,True,0.06,6,0,110.0,234.0,39,206.72,0.1667,11,baseline
+Multiple Simultaneous Wildfires,optimised,42,6,150.0,5,True,0.08,8,0,80.0,108.0,18,161.31,0.1667,8,baseline
+Multiple Simultaneous Wildfires,baseline,7,6,150.0,5,True,0.15,15,0,140.0,264.0,44,241.84,0.1667,14,baseline
+Multiple Simultaneous Wildfires,optimised,7,6,150.0,5,True,0.21,21,0,90.0,168.0,28,184.38,0.1667,9,baseline
+High-Wind Wildfire,baseline,42,2,100.0,2,False,5.99,599,186,,200.0,34,98.4,0.17,30,optimised
+High-Wind Wildfire,optimised,42,2,100.0,2,False,4.89,489,162,,200.0,34,140.24,0.17,30,optimised
+High-Wind Wildfire,baseline,7,2,100.0,2,False,5.18,518,151,,200.0,34,137.27,0.17,30,optimised
+High-Wind Wildfire,optimised,7,2,100.0,2,False,5.16,516,165,,200.0,34,134.44,0.17,30,optimised
+High-Wind Wildfire,baseline,42,4,100.0,2,False,4.87,487,138,,400.0,68,188.62,0.17,30,optimised
+High-Wind Wildfire,optimised,42,4,100.0,2,True,0.25,25,0,140.0,204.0,34,158.41,0.1667,14,optimised
+High-Wind Wildfire,baseline,7,4,100.0,2,False,4.47,447,110,,400.0,68,166.92,0.17,30,optimised
+High-Wind Wildfire,optimised,7,4,100.0,2,False,1.6,160,45,,400.0,68,253.12,0.17,30,optimised
+High-Wind Wildfire,baseline,42,6,150.0,2,True,0.13,13,0,100.0,180.0,30,199.32,0.1667,10,optimised
+High-Wind Wildfire,optimised,42,6,150.0,2,True,0.04,4,0,80.0,90.0,15,185.35,0.1667,8,optimised
+High-Wind Wildfire,baseline,7,6,150.0,2,False,2.02,202,65,,570.0,95,439.6,0.1667,30,optimised
+High-Wind Wildfire,optimised,7,6,150.0,2,True,0.2,20,0,90.0,168.0,28,191.49,0.1667,9,optimised

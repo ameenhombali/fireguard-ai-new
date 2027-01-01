@@ -1,0 +1,100 @@
+{
+  "model_name": "HistGradientBoostingClassifier (Baseline, VIIRS-only)",
+  "target_definition": "Binary occurrence (>=1 NASA VIIRS N20 detection with type==0 and confidence in {'n','h'}) per 0.25\u00b0 x 0.25\u00b0 cell per month. NOT confirmed ground wildfire ignition.",
+  "seed": 42,
+  "filter_counts": {
+    "total_cleaned_rows": 3691147,
+    "excluded_non_vegetation_type": 426925,
+    "vegetation_type_0_rows": 3264222,
+    "excluded_low_confidence_within_type_0": 610837,
+    "primary_model_rows": 2653385
+  },
+  "panel_metadata": {
+    "grid_resolution_deg": 0.25,
+    "active_cells_in_2020_2024_universe": 4500,
+    "novel_2025_positive_cell_months_outside_universe": 32,
+    "total_2025_positive_cell_months": 24552,
+    "panel_rows_2021_2025": 270000
+  },
+  "class_balance": {
+    "train_2021_2024_rows": 216000,
+    "train_positive_rows": 94467,
+    "train_positive_rate": 0.4373,
+    "test_2025_rows": 54000,
+    "test_positive_rows": 24520,
+    "test_positive_rate": 0.4541
+  },
+  "feature_columns": [
+    "lat_bin",
+    "lon_bin",
+    "month_sin",
+    "month_cos",
+    "prev_year_same_month_count",
+    "prev_year_total_count",
+    "prev_year_mean_frp",
+    "prev_year_high_conf_share",
+    "prev_year_day_share"
+  ],
+  "validation_2024_selected_threshold": 0.3849,
+  "test_2025_metrics_threshold_0_5": {
+    "threshold": 0.5,
+    "precision": 0.8296,
+    "recall": 0.7914,
+    "f1_score": 0.81,
+    "pr_auc": 0.9014,
+    "roc_auc": 0.912,
+    "brier_score": 0.1189,
+    "confusion_matrix": {
+      "tn": 25494,
+      "fp": 3986,
+      "fn": 5116,
+      "tp": 19404
+    }
+  },
+  "test_2025_metrics_val_tuned_threshold": {
+    "threshold": 0.3849,
+    "precision": 0.7729,
+    "recall": 0.8587,
+    "f1_score": 0.8136,
+    "pr_auc": 0.9014,
+    "roc_auc": 0.912,
+    "brier_score": 0.1189,
+    "confusion_matrix": {
+      "tn": 23295,
+      "fp": 6185,
+      "fn": 3465,
+      "tp": 21055
+    }
+  },
+  "persistence_baseline_2025_metrics": {
+    "threshold": 0.5,
+    "precision": 0.7861,
+    "recall": 0.7769,
+    "f1_score": 0.7815,
+    "pr_auc": 0.712,
+    "roc_auc": 0.8006,
+    "brier_score": 0.1973,
+    "confusion_matrix": {
+      "tn": 24297,
+      "fp": 5183,
+      "fn": 5470,
+      "tp": 19050
+    }
+  },
+  "permutation_importance_pr_auc_2025": {
+    "prev_year_same_month_count": 0.17841,
+    "month_sin": 0.11557,
+    "lat_bin": 0.0266,
+    "prev_year_total_count": 0.02455,
+    "month_cos": 0.0207,
+    "lon_bin": 0.0164,
+    "prev_year_day_share": 0.00667,
+    "prev_year_mean_frp": 0.00159,
+    "prev_year_high_conf_share": 0.00019
+  },
+  "artifacts": {
+    "model_artifact": "data\\processed\\hotspot_model_baseline.joblib",
+    "risk_map_2025_csv": "data\\processed\\risk_map_2025_025deg.csv",
+    "evaluation_json": "data\\processed\\hotspot_model_evaluation.json"
+  }
+}
